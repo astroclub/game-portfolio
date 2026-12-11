@@ -1,25 +1,23 @@
 # ASTROCLUB · Game Distribution
 
-Portafolio de distribución de juegos: **472 títulos integrados** (Pragmatic Play 238 · Ruby Play 229 · Nexus Originals) corriendo en infraestructura propia.
+**Los juegos, completos, bajo propiedad y operación de ASTROCLUB.** 472 títulos operando en infraestructura propia — Pragmatic Play 238 · Ruby Play 229 · Nexus Originals. Nada simulado: clientes íntegros, residentes en servidores propios, exportables a cualquier plataforma cuando se decida.
 
-## Galería pública (GitHub Pages)
-Esta misma página se publica como sitio: galería completa con buscador, filtros por estudio y ejecución de cada título en un visor integrado.
+## Portafolio en vivo (GitHub Pages)
+Galería con los 472 títulos corriendo en vivo — buscador, filtros por estudio, ejecución en visor integrado.
 
-## Qué incluye la operación
-- Distribución en dominio propio (sin restricciones de framing de terceros)
-- Gestión completa de ciclo de vida de sesiones por título
-- Control de capacidad del upstream (regulación de tasa, reintentos, cola de prioridad)
-- Infraestructura de contenido y media delivery autogestionadas
-- Motor de divisas COP/ARS configurable (factor + redondeo)
-- Integración de cuentas en tiempo real firmada criptográficamente (débito / crédito / reversa)
-- Catálogo unificado en formato estándar: `GET {API}/api/catalogo/multi`
+## Argumentos de propiedad
+- **Clientes y assets residentes en servidores propios** — operan independientemente de terceros
+- **Distribución bajo dominio de operación propio** — sin dependencias de framing externo
+- **Ciclo de vida de sesiones autónomo** — apertura, renovación y recuperación sin intervención externa
+- **Media delivery soberana** — catálogo e imágenes desde infraestructura propia
+- **Motor de divisas COP/ARS** configurable desde panel propio
+- **Liquidación de cuentas en tiempo real** firmada criptográficamente contra el libro mayor
+- **Inventario exportable** en formato estándar: `GET {API}/api/catalogo/multi`
 
-## Despliegue
-Sitio estático: sirve este folder en cualquier hosting (GitHub Pages incluido).
-
+## Estructura
 ```
-config.js   → ASTRO_CFG.API = URL del backend de distribución
-index.html  → galería + ficha técnica
+config.js   → ASTRO_CFG.API = endpoint del backend de distribución
+index.html  → portafolio en vivo + ownership brief
 ```
 
-Todo el contenido © ASTROCLUB. Marcas de los estudios pertenecen a sus respectivos propietarios.
+ASTROCLUB posee y opera esta plataforma. Marcas de los estudios corresponden a sus titulares.
