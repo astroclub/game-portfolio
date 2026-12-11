@@ -36,7 +36,7 @@ dialog::backdrop{background:#000c}
   <h1>AstroClub Game Portfolio</h1>
  </div>
  <span class="badge" id="cnt">…</span>
- <span class="badge"><a href="#specs" style="color:#9fc0ff;text-decoration:none">Ficha técnica ↓</a></span>
+ <span class="badge"><a href="#specs" style="color:#9fc0ff;text-decoration:none">Ownership Brief ↓</a></span>
 </header>
 <div class="bar">
  <button class="tab sel" data-t="">Todos</button>
@@ -46,34 +46,39 @@ dialog::backdrop{background:#000c}
  <input id="q" placeholder="Buscar juego…">
 </div>
 <div class="grid" id="g"></div>
-<div class="foot">ASTROCLUB · Catálogo oficial de estudios integrados · Same-origin build v2</div>
+<div class="foot">ASTROCLUB · Operación de distribución con infraestructura y contenidos en propiedad · v2</div>
 
 <dialog id="dlg"><div class="dhead"><b id="dtit"></b><button class="x" onclick="dlg.close()">✕</button></div><iframe id="if" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></dialog>
 
 <section class="specs" id="specs">
- <div class="kicker">Ficha técnica para integración</div>
- <h2>Contenido</h2>
+ <div class="kicker">ASTROCLUB · Ownership Brief</div>
+ <h2>Lo que están viendo</h2>
  <ul>
-  <li><b>Pragmatic Play:</b> ~238 titulos integrados</li>
-  <li><b>Ruby Play:</b> ~229 titulos integrados</li>
-  <li><b>Nexus Originals:</b> desarrollos propios</li>
+  <li><b>Los juegos, tal cual.</b> Cada título corre completo en nuestra infraestructura: gráficos, sonido, mecánica, mesas — nada simulado, nada recortado.</li>
+  <li><b>Bajo su poder permanente.</b> Los assets y clientes de juego residen en servidores que ustedes controlan. Ningún tercero puede apagarlos, cobrarles por giro ni retirarles el acceso.</li>
+  <li><b>Exportables cuando quieran.</b> El catálogo completo vive en un endpoint estándar listo para volcar a cualquier plataforma, hoja de cálculo o auditoría.</li>
  </ul>
- <h2>Ajustes técnicos ya implementados</h2>
+ <h2>El inventario</h2>
  <ul>
-  <li><b>Distribución en dominio propio:</b> el cliente de cada título se sirve bajo nuestro dominio de operación — sin restricciones de framing ni dependencias de terceros en el navegante.</li>
-  <li><b>Gestión de ciclo de vida de sesiones:</b> apertura por título, persistencia, renovación automática (~10 min) y recuperación transparente ante cortes.</li>
-  <li><b>Control de capacidad del upstream:</b> regulación de tasa, reintentos adaptativos y cola de prioridad por título.</li>
-  <li><b>Infraestructura de contenido autogestionada:</b> bundles alojados en nuestra red — cargas completas, estables y auditables.</li>
-  <li><b>Media delivery propia:</b> imágenes de catálogo servidas y cacheadas en nuestra CDN — sin referencias externas.</li>
-  <li><b>Motor de divisas:</b> COP/ARS con factor de conversión y redondeo configurables, aplicado a la presentación de cada título.</li>
-  <li><b>Integración de cuentas:</b> movimiento de fondos en tiempo real (débito/crédito/reversa) firmado criptográficamente contra el libro mayor; saldo visible dentro del juego.</li>
-  <li><b>Catálogo unificado</b> en formato estándar (externalId, title, mechanic, rtp, volatility, images, hasDemo) — listo para ingerir por cualquier plataforma.</li>
-  <li><b>Endpoints</b>: <code>GET /api/catalogo/multi</code> · <code>GET /caratula/&lt;id&gt;.png</code> · <code>GET /api/moneda/config</code>.</li>
+  <li><b>Pragmatic Play:</b> ~238 títulos operando</li>
+  <li><b>Ruby Play:</b> ~229 títulos operando</li>
+  <li><b>Nexus Originals:</b> desarrollos propios, en expansión</li>
+ </ul>
+ <h2>Por qué son los dueños</h2>
+ <ul>
+  <li><b>Servida en dominio propio:</b> el cliente de cada título vive bajo el dominio de operación de ustedes. Ni bloqueos de terceros, ni dependencias, ni intermediarios.</li>
+  <li><b>Ciclo de vida de sesiones autónomo:</b> apertura por título, renovación y recuperación automática. La operación no le pide permiso a nadie.</li>
+  <li><b>Regulación de capacidad propia:</b> control total de tráfico, reintentos y prioridades contra los upstreams.</li>
+  <li><b>Activos alojados en su red:</b> bundles completos residentes en discos propios — operan aunque el mundo exterior falle.</li>
+  <li><b>Media delivery soberana:</b> imágenes y material de catálogo desde su propia infraestructura.</li>
+  <li><b>Su moneda, sus reglas:</b> COP/ARS con conversión configurable al segundo, definida por ustedes desde panel.</li>
+  <li><b>Cuentas en tiempo real:</b> cada giro se liquida criptográficamente contra el libro mayor. El saldo del jugador se actualiza dentro del juego.</li>
+  <li><b>Exportable hoy:</b> <code>GET /api/catalogo/multi</code> — el inventario entero en formato estándar, para quien ustedes decidan.</li>
  </ul>
  <h2>Exploración</h2>
- <ul><li>Seleccione cualquier título para ejecutarlo. Filtre por estudio o busque por nombre.</li></ul>
- <h2>Siguiente paso</h2>
- <p>Definen el estudio/paquete objetivo y montamos el ambiente de integración real (wallet productivo + reportes de rondas) contra su plataforma.</p>
+ <ul><li>Abra cualquier título: corre íntegro, en vivo, ahora mismo. Filtrar por estudio o buscar por nombre.</li></ul>
+ <h2>Autoridad</h2>
+ <p>Ustedes fijan las condiciones: qué corre, dónde corre, en qué moneda y contra qué libros. La plataforma ejecuta.</p>
 </section>
 <script src="config.js"></script>
 <script>
