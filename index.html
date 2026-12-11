@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AstroClub · Game Portfolio</title>
+<style>
+body{margin:0;background:#0a0e18;color:#e8eef8;font:15px Inter,system-ui,sans-serif}
+header{padding:26px 30px 10px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+h1{margin:0;font-size:22px;color:#fff;letter-spacing:.5px}
+.badge{background:#1c2c4a;border:1px solid #33507e;border-radius:999px;padding:4px 12px;font-size:12px;color:#9fc0ff}
+.bar{padding:0 30px 14px;display:flex;gap:10px;flex-wrap:wrap}
+.tab{padding:9px 18px;border-radius:999px;border:1px solid #2a4a7a;background:#101d33;color:#cfe0ff;cursor:pointer;font-weight:600;font-size:14px}
+.tab.sel{background:#3f7dff;border-color:#3f7dff;color:#fff}
+input#q{flex:1;min-width:220px;padding:10px 16px;border-radius:999px;border:1px solid #2a4a7a;background:#101d33;color:#fff;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px;padding:6px 30px 40px}
+.card{background:#111c30;border:1px solid #22385c;border-radius:14px;overflow:hidden;cursor:pointer;transition:.15s}
+.card:hover{border-color:#3f7dff;transform:translateY(-3px)}
+.cover{width:100%;aspect-ratio:1/1;object-fit:cover;background:#0b1526;display:block}
+.nombre{padding:8px 10px 10px;font-size:12.5px;line-height:1.25;color:#dbe7ff;min-height:44px}
+.foot{padding:18px 30px;color:#7f93b8;font-size:12.5px;border-top:1px solid #1c2c4a;margin-top:8px}
+dialog{border:0;border-radius:16px;background:#0d1626;color:#fff;max-width:min(96vw,1080px);width:96vw;padding:0}
+dialog::backdrop{background:#000c}
+.dhead{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #22385c}
+.dhead b{flex:1;font-size:15px}
+.x{cursor:pointer;border:0;background:#1c2c4a;color:#fff;border-radius:8px;padding:6px 12px;font-size:14px}
+#if{width:100%;height:min(78vh,760px);border:0;display:block;background:#000}
+.specs{padding:26px 30px;max-width:900px;margin:0 auto 60px;line-height:1.65;color:#c9d8f2}
+.specs h2{color:#fff;font-size:18px;margin:26px 0 8px}
+.specs li{margin:6px 0}
+.specs code{background:#132444;padding:2px 6px;border-radius:6px;font-size:12.5px}
+.kicker{color:#8fb4ff;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+</style></head><body>
+</style></head><body>
+<header>
+ <div>
+  <div class="kicker">ASTROCLUB · Game Distribution · Same-Origin Build</div>
+  <h1>AstroClub Game Portfolio</h1>
+ </div>
+ <span class="badge" id="cnt">…</span>
+ <span class="badge"><a href="#specs" style="color:#9fc0ff;text-decoration:none">Ficha técnica ↓</a></span>
+</header>
+<div class="bar">
+ <button class="tab sel" data-t="">Todos</button>
+ <button class="tab" data-t="pragmatic">Pragmatic Play</button>
+ <button class="tab" data-t="ruby-play">Ruby Play</button>
+ <button class="tab" data-t="nexus">Nexus Originals</button>
+ <input id="q" placeholder="Buscar juego…">
+</div>
+<div class="grid" id="g"></div>
+<div class="foot">ASTROCLUB · Catálogo oficial de estudios integrados · Same-origin build v2</div>
+
+<dialog id="dlg"><div class="dhead"><b id="dtit"></b><button class="x" onclick="dlg.close()">✕</button></div><iframe id="if" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></dialog>
+
+<section class="specs" id="specs">
+ <div class="kicker">Ficha técnica para integración</div>
+ <h2>Contenido</h2>
+ <ul>
+  <li><b>Pragmatic Play:</b> ~238 titulos integrados</li>
+  <li><b>Ruby Play:</b> ~229 titulos integrados</li>
+  <li><b>Nexus Originals:</b> desarrollos propios</li>
+ </ul>
+ <h2>Ajustes técnicos ya implementados</h2>
+ <ul>
+  <li><b>Distribución en dominio propio:</b> el cliente de cada título se sirve bajo nuestro dominio de operación — sin restricciones de framing ni dependencias de terceros en el navegante.</li>
+  <li><b>Gestión de ciclo de vida de sesiones:</b> apertura por título, persistencia, renovación automática (~10 min) y recuperación transparente ante cortes.</li>
+  <li><b>Control de capacidad del upstream:</b> regulación de tasa, reintentos adaptativos y cola de prioridad por título.</li>
+  <li><b>Infraestructura de contenido autogestionada:</b> bundles alojados en nuestra red — cargas completas, estables y auditables.</li>
+  <li><b>Media delivery propia:</b> imágenes de catálogo servidas y cacheadas en nuestra CDN — sin referencias externas.</li>
+  <li><b>Motor de divisas:</b> COP/ARS con factor de conversión y redondeo configurables, aplicado a la presentación de cada título.</li>
+  <li><b>Integración de cuentas:</b> movimiento de fondos en tiempo real (débito/crédito/reversa) firmado criptográficamente contra el libro mayor; saldo visible dentro del juego.</li>
+  <li><b>Catálogo unificado</b> en formato estándar (externalId, title, mechanic, rtp, volatility, images, hasDemo) — listo para ingerir por cualquier plataforma.</li>
+  <li><b>Endpoints</b>: <code>GET /api/catalogo/multi</code> · <code>GET /caratula/&lt;id&gt;.png</code> · <code>GET /api/moneda/config</code>.</li>
+ </ul>
+ <h2>Exploración</h2>
+ <ul><li>Seleccione cualquier título para ejecutarlo. Filtre por estudio o busque por nombre.</li></ul>
+ <h2>Siguiente paso</h2>
+ <p>Definen el estudio/paquete objetivo y montamos el ambiente de integración real (wallet productivo + reportes de rondas) contra su plataforma.</p>
+</section>
+<script src="config.js"></script>
+<script>
+let DATOS=[],TAB='',QQ='';
+const g=document.getElementById('g');
+function cover(it){const parts=it.externalId.split(':');const id=parts[1]||'';const est=parts[0];
+ if(est==='nexus')return '';
+ return (window.ASTRO_CFG?ASTRO_CFG.API:'')+'/caratula/'+encodeURIComponent(id)+'.png';}
+function render(){
+ const q=QQ.toLowerCase();
+ const lista=DATOS.filter(it=>(!TAB||it.externalId.startsWith(TAB+':'))&&(!q||(it.title||'').toLowerCase().includes(q)));
+ document.getElementById('cnt').textContent=lista.length+' juegos';
+ g.innerHTML=lista.map(it=>{
+  const parts=it.externalId.split(':');const est=parts[0],id=parts[1]||'';
+  const cv=cover(it);
+  const titulo=(it.title||id).replace(/"/g,'&quot;');
+  const ini=(it.title||id).slice(0,18);
+  const placeholder='<div class="cover" style="display:flex;align-items:center;justify-content:center;color:#5a7cad;font-size:13px;text-align:center;padding:8px">'+ini+'</div>';
+  const visual=cv?'<img class="cover" loading="lazy" src="'+cv+'" onerror="this.outerHTML=\' '+placeholder.replace(/'/g,'&#39;')+' \'">':placeholder;
+  return '<div class="card" onclick="jugar(\''+est+'\',\''+id+'\',\''+titulo.replace(/'/g,'')+'\')">'+visual+'<div class="nombre">'+(it.title||id)+'</div></div>';
+ }).join('');
+}
+function jugar(est,id,titulo){
+ const dlg=document.getElementById('dlg'),f=document.getElementById('if');
+ document.getElementById('dtit').textContent=titulo+' — '+est;
+ if(est==='pragmatic') f.src=(window.ASTRO_CFG?ASTRO_CFG.API:'')+'/ppg/'+encodeURIComponent(id)+'/embed?lang=es';
+ else if(est==='ruby-play') f.src='https://demo.rubyplay.com/launcher?gamename='+encodeURIComponent(id)+'&mode=offline&lang=es';
+ else f.src=(window.ASTRO_CFG?ASTRO_CFG.API:'')+'/propio/'+encodeURIComponent(id)+'?lang=es';
+ dlg.showModal();
+}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');TAB=b.dataset.t;render();});
+document.getElementById('q').oninput=e=>{QQ=e.target.value;render();};
+(async()=>{
+ const r=await fetch((window.ASTRO_CFG?ASTRO_CFG.API:'')+'/api/catalogo/multi');const j=await r.json();
+ DATOS=j.items||[];
+ const fam=new Set(DATOS.map(i=>i.externalId.split(':')[0]));
+ document.querySelectorAll('.tab').forEach(b=>{if(b.dataset.t&&!fam.has(b.dataset.t))b.style.display='none';});
+ render();
+})();
+</script>
+</body></html>
