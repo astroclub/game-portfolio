@@ -42,6 +42,7 @@ dialog::backdrop{background:#000c}
  <button class="tab sel" data-t="">Todos</button>
  <button class="tab" data-t="pragmatic">Pragmatic Play</button>
  <button class="tab" data-t="ruby-play">Ruby Play</button>
+ <button class="tab" data-t="hacksaw">Hacksaw Gaming</button>
  <button class="tab" data-t="nexus">Nexus Originals</button>
  <input id="q" placeholder="Buscar juego…">
 </div>
@@ -106,6 +107,7 @@ function jugar(est,id,titulo){
  document.getElementById('dtit').textContent=titulo+' — '+est;
  if(est==='pragmatic') f.src=(window.ASTRO_CFG?ASTRO_CFG.API:'')+'/ppg/'+encodeURIComponent(id)+'/page?lang=es';
  else if(est==='ruby-play') f.src='https://demo.rubyplay.com/launcher?gamename='+encodeURIComponent(id)+'&mode=offline&lang=es';
+ else if(est==='hacksaw') f.src=(window.ASTRO_CFG?ASTRO_CFG.API:'')+'/mm/hacksaw/'+encodeURIComponent(id)+'/page?lang=es';
  else f.src=(window.ASTRO_CFG?ASTRO_CFG.API:'')+'/propio/'+encodeURIComponent(id)+'?lang=es';
  dlg.showModal();
 }
